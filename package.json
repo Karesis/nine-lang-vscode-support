@@ -1,0 +1,26 @@
+{
+  "name": "9-lang-support",
+  "displayName": "9-lang Support",
+  "description": "Syntax highlighting for 9-lang",
+  "version": "0.0.1",
+  "publisher": "karesis", 
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "9lang",
+      "aliases": ["9-lang", "9", "nine"],
+      "extensions": [".9"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "9lang",
+      "scopeName": "source.9lang",
+      "path": "./syntaxes/9lang.tmLanguage.json"
+    }]
+  }
+}
